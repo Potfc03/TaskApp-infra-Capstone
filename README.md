@@ -94,4 +94,4 @@ To safely teardown resources and prevent further AWS billing, securely execute t
 
 ---
 
-*Author: Owolabi Agbabiaka (Cloud & DevOps Engineer)*
+*Author: Temitope Olanipekun (Cloud & DevOps Engineer)*
